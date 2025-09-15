@@ -21,7 +21,7 @@ SET default_tablespace = '';
 SET default_table_access_method = heap;
 
 --
--- Name: items; Type: TABLE; Schema: public; Owner: krawy
+-- Name: items; Type: TABLE; Schema: public; Owner: vlad
 --
 
 CREATE TABLE public.items (
@@ -31,10 +31,10 @@ CREATE TABLE public.items (
 );
 
 
-ALTER TABLE public.items OWNER TO krawy;
+ALTER TABLE public.items OWNER TO vlad;
 
 --
--- Name: items_id_seq; Type: SEQUENCE; Schema: public; Owner: krawy
+-- Name: items_id_seq; Type: SEQUENCE; Schema: public; Owner: vlad
 --
 
 CREATE SEQUENCE public.items_id_seq
@@ -46,17 +46,17 @@ CREATE SEQUENCE public.items_id_seq
     CACHE 1;
 
 
-ALTER TABLE public.items_id_seq OWNER TO krawy;
+ALTER TABLE public.items_id_seq OWNER TO vlad;
 
 --
--- Name: items_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: krawy
+-- Name: items_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: vlad
 --
 
 ALTER SEQUENCE public.items_id_seq OWNED BY public.items.id;
 
 
 --
--- Name: reviews; Type: TABLE; Schema: public; Owner: krawy
+-- Name: reviews; Type: TABLE; Schema: public; Owner: vlad
 --
 
 CREATE TABLE public.reviews (
@@ -69,10 +69,10 @@ CREATE TABLE public.reviews (
 );
 
 
-ALTER TABLE public.reviews OWNER TO krawy;
+ALTER TABLE public.reviews OWNER TO vlad;
 
 --
--- Name: reviews_id_seq; Type: SEQUENCE; Schema: public; Owner: krawy
+-- Name: reviews_id_seq; Type: SEQUENCE; Schema: public; Owner: vlad
 --
 
 CREATE SEQUENCE public.reviews_id_seq
@@ -84,17 +84,17 @@ CREATE SEQUENCE public.reviews_id_seq
     CACHE 1;
 
 
-ALTER TABLE public.reviews_id_seq OWNER TO krawy;
+ALTER TABLE public.reviews_id_seq OWNER TO vlad;
 
 --
--- Name: reviews_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: krawy
+-- Name: reviews_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: vlad
 --
 
 ALTER SEQUENCE public.reviews_id_seq OWNED BY public.reviews.id;
 
 
 --
--- Name: routes; Type: TABLE; Schema: public; Owner: krawy
+-- Name: routes; Type: TABLE; Schema: public; Owner: vlad
 --
 
 CREATE TABLE public.routes (
@@ -106,10 +106,10 @@ CREATE TABLE public.routes (
 );
 
 
-ALTER TABLE public.routes OWNER TO krawy;
+ALTER TABLE public.routes OWNER TO vlad;
 
 --
--- Name: routes_id_seq; Type: SEQUENCE; Schema: public; Owner: krawy
+-- Name: routes_id_seq; Type: SEQUENCE; Schema: public; Owner: vlad
 --
 
 CREATE SEQUENCE public.routes_id_seq
@@ -121,17 +121,17 @@ CREATE SEQUENCE public.routes_id_seq
     CACHE 1;
 
 
-ALTER TABLE public.routes_id_seq OWNER TO krawy;
+ALTER TABLE public.routes_id_seq OWNER TO vlad;
 
 --
--- Name: routes_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: krawy
+-- Name: routes_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: vlad
 --
 
 ALTER SEQUENCE public.routes_id_seq OWNED BY public.routes.id;
 
 
 --
--- Name: travel_routes; Type: TABLE; Schema: public; Owner: krawy
+-- Name: travel_routes; Type: TABLE; Schema: public; Owner: vlad
 --
 
 CREATE TABLE public.travel_routes (
@@ -145,10 +145,10 @@ CREATE TABLE public.travel_routes (
 );
 
 
-ALTER TABLE public.travel_routes OWNER TO krawy;
+ALTER TABLE public.travel_routes OWNER TO vlad;
 
 --
--- Name: travel_routes_id_seq; Type: SEQUENCE; Schema: public; Owner: krawy
+-- Name: travel_routes_id_seq; Type: SEQUENCE; Schema: public; Owner: vlad
 --
 
 CREATE SEQUENCE public.travel_routes_id_seq
@@ -160,45 +160,45 @@ CREATE SEQUENCE public.travel_routes_id_seq
     CACHE 1;
 
 
-ALTER TABLE public.travel_routes_id_seq OWNER TO krawy;
+ALTER TABLE public.travel_routes_id_seq OWNER TO vlad;
 
 --
--- Name: travel_routes_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: krawy
+-- Name: travel_routes_id_seq; Type: SEQUENCE OWNED BY; Schema: public; Owner: vlad
 --
 
 ALTER SEQUENCE public.travel_routes_id_seq OWNED BY public.travel_routes.id;
 
 
 --
--- Name: items id; Type: DEFAULT; Schema: public; Owner: krawy
+-- Name: items id; Type: DEFAULT; Schema: public; Owner: vlad
 --
 
 ALTER TABLE ONLY public.items ALTER COLUMN id SET DEFAULT nextval('public.items_id_seq'::regclass);
 
 
 --
--- Name: reviews id; Type: DEFAULT; Schema: public; Owner: krawy
+-- Name: reviews id; Type: DEFAULT; Schema: public; Owner: vlad
 --
 
 ALTER TABLE ONLY public.reviews ALTER COLUMN id SET DEFAULT nextval('public.reviews_id_seq'::regclass);
 
 
 --
--- Name: routes id; Type: DEFAULT; Schema: public; Owner: krawy
+-- Name: routes id; Type: DEFAULT; Schema: public; Owner: vlad
 --
 
 ALTER TABLE ONLY public.routes ALTER COLUMN id SET DEFAULT nextval('public.routes_id_seq'::regclass);
 
 
 --
--- Name: travel_routes id; Type: DEFAULT; Schema: public; Owner: krawy
+-- Name: travel_routes id; Type: DEFAULT; Schema: public; Owner: vlad
 --
 
 ALTER TABLE ONLY public.travel_routes ALTER COLUMN id SET DEFAULT nextval('public.travel_routes_id_seq'::regclass);
 
 
 --
--- Data for Name: items; Type: TABLE DATA; Schema: public; Owner: krawy
+-- Data for Name: items; Type: TABLE DATA; Schema: public; Owner: vlad
 --
 
 COPY public.items (id, name, description) FROM stdin;
@@ -209,7 +209,7 @@ COPY public.items (id, name, description) FROM stdin;
 
 
 --
--- Data for Name: reviews; Type: TABLE DATA; Schema: public; Owner: krawy
+-- Data for Name: reviews; Type: TABLE DATA; Schema: public; Owner: vlad
 --
 
 COPY public.reviews (id, route_id, username, rating, created_at) FROM stdin;
@@ -217,7 +217,7 @@ COPY public.reviews (id, route_id, username, rating, created_at) FROM stdin;
 
 
 --
--- Data for Name: routes; Type: TABLE DATA; Schema: public; Owner: krawy
+-- Data for Name: routes; Type: TABLE DATA; Schema: public; Owner: vlad
 --
 
 COPY public.routes (id, title, description, location, created_at) FROM stdin;
@@ -226,7 +226,7 @@ COPY public.routes (id, title, description, location, created_at) FROM stdin;
 
 
 --
--- Data for Name: travel_routes; Type: TABLE DATA; Schema: public; Owner: krawy
+-- Data for Name: travel_routes; Type: TABLE DATA; Schema: public; Owner: vlad
 --
 
 COPY public.travel_routes (id, name, description, location, duration, rating) FROM stdin;
@@ -236,35 +236,35 @@ COPY public.travel_routes (id, name, description, location, duration, rating) FR
 
 
 --
--- Name: items_id_seq; Type: SEQUENCE SET; Schema: public; Owner: krawy
+-- Name: items_id_seq; Type: SEQUENCE SET; Schema: public; Owner: vlad
 --
 
 SELECT pg_catalog.setval('public.items_id_seq', 8, true);
 
 
 --
--- Name: reviews_id_seq; Type: SEQUENCE SET; Schema: public; Owner: krawy
+-- Name: reviews_id_seq; Type: SEQUENCE SET; Schema: public; Owner: 
 --
 
 SELECT pg_catalog.setval('public.reviews_id_seq', 1, false);
 
 
 --
--- Name: routes_id_seq; Type: SEQUENCE SET; Schema: public; Owner: krawy
+-- Name: routes_id_seq; Type: SEQUENCE SET; Schema: public; Owner: vlad
 --
 
 SELECT pg_catalog.setval('public.routes_id_seq', 1, true);
 
 
 --
--- Name: travel_routes_id_seq; Type: SEQUENCE SET; Schema: public; Owner: krawy
+-- Name: travel_routes_id_seq; Type: SEQUENCE SET; Schema: public; Owner: vlad
 --
 
 SELECT pg_catalog.setval('public.travel_routes_id_seq', 16, true);
 
 
 --
--- Name: items items_pkey; Type: CONSTRAINT; Schema: public; Owner: krawy
+-- Name: items items_pkey; Type: CONSTRAINT; Schema: public; Owner: vlad
 --
 
 ALTER TABLE ONLY public.items
@@ -272,7 +272,7 @@ ALTER TABLE ONLY public.items
 
 
 --
--- Name: reviews reviews_pkey; Type: CONSTRAINT; Schema: public; Owner: krawy
+-- Name: reviews reviews_pkey; Type: CONSTRAINT; Schema: public; Owner: vlad
 --
 
 ALTER TABLE ONLY public.reviews
@@ -280,7 +280,7 @@ ALTER TABLE ONLY public.reviews
 
 
 --
--- Name: routes routes_pkey; Type: CONSTRAINT; Schema: public; Owner: krawy
+-- Name: routes routes_pkey; Type: CONSTRAINT; Schema: public; Owner: vlad
 --
 
 ALTER TABLE ONLY public.routes
@@ -288,7 +288,7 @@ ALTER TABLE ONLY public.routes
 
 
 --
--- Name: travel_routes travel_routes_pkey; Type: CONSTRAINT; Schema: public; Owner: krawy
+-- Name: travel_routes travel_routes_pkey; Type: CONSTRAINT; Schema: public; Owner: vlad
 --
 
 ALTER TABLE ONLY public.travel_routes
@@ -296,7 +296,7 @@ ALTER TABLE ONLY public.travel_routes
 
 
 --
--- Name: reviews reviews_route_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: krawy
+-- Name: reviews reviews_route_id_fkey; Type: FK CONSTRAINT; Schema: public; Owner: vlad
 --
 
 ALTER TABLE ONLY public.reviews
